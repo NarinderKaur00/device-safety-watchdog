@@ -1,0 +1,45 @@
+# ======================================================================
+# Production HTTPS reverse proxy for the Device Safety Watchdog.
+#
+# Caddy AUTOMATICALLY obtains and renews real TLS certificates from
+# Let's Encrypt for your domain — zero manual cert work. It serves the
+# built React frontend and proxies /api/* to the FastAPI backend.
+#
+# Steps:
+#   1. cd frontend && npm run build        # builds frontend/dist
+#   2. uvicorn api:app --port 8000         # backend
+#   3. caddy run --config Caddyfile        # HTTPS on your domain
+# ======================================================================
+
+# --- PRODUCTION: replace with your real domain (Caddy gets HTTPS automatically) ---
+your-domain.com {
+    encode gzip
+
+    # API calls -> FastAPI backend
+    handle /api/* {
+        uri strip_prefix /api
+        reverse_proxy localhost:8000
+    }
+
+    # Everything else -> the built React app (with SPA fallback for React Router)
+    handle {
+        root * frontend/dist
+        try_files {path} /index.html
+        file_server
+    }
+}
+
+# --- LOCAL HTTPS TESTING: uncomment to serve https://localhost with an
+#     automatically-trusted local certificate (no browser warning) ---
+# localhost {
+#     encode gzip
+#     handle /api/* {
+#         uri strip_prefix /api
+#         reverse_proxy localhost:8000
+#     }
+#     handle {
+#         root * frontend/dist
+#         try_files {path} /index.html
+#         file_server
+#     }
+# }

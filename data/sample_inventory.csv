@@ -1,0 +1,111 @@
+device_id,device_name,manufacturer,model,department,quantity
+DEV-001,Infusion Pump,Bd Switzerland Sàrl,Alaris,ICU,11
+DEV-002,Infusion Pump,Sequel Med Tech,twiist,ICU,5
+DEV-003,Infusion Pump,Belmont Instrument Corporation,The Belmont® Rapid Infuser FMS2000,ICU,13
+DEV-004,Infusion Pump,Avid Medical,AVID TruCustom,ICU,21
+DEV-005,Infusion Pump,Ace Medical Co,AutoSelector,ICU,2
+DEV-006,Infusion Pump,Icu Medical,CADD,ICU,3
+DEV-007,Infusion Pump,Unomedical A/S,neria™,ICU,27
+DEV-008,Ventilator,Flexicare Medical Limited,Neoforce,ICU,18
+DEV-009,Ventilator,Allied Medical,Life Support Products,ICU,4
+DEV-010,Ventilator,Meditera Tibbi Malzeme Sanayi Ve Ticaret Anonim Sirketi,Standard Breathing Circuit with Mouthpie,ICU,12
+DEV-011,Ventilator,Hamilton Medical Ag,HAMILTON-G5,ICU,19
+DEV-012,Ventilator,Westmed,Hyperinflation,ICU,2
+DEV-013,Ventilator,Maquet Critical Care Ab,Gas cylinder Restrainer Servo-s,ICU,30
+DEV-014,Ventilator,Respironics,DreamStation,ICU,17
+DEV-015,Defibrillator,Zoll Medical Corporation,M SERIES BIPHASIC,Emergency,7
+DEV-016,Defibrillator,Zoll Medical Corporation,E SERIES,Emergency,2
+DEV-017,Defibrillator,Zoll Medical Corporation,X SERIES,Emergency,3
+DEV-018,Defibrillator,Boston Scientific Corporation,MOMENTUM™ CRT-D,Emergency,14
+DEV-019,Defibrillator,Zoll Medical Corporation,PROPAQ MD,Emergency,14
+DEV-020,Defibrillator,St. Jude Medical,Gallant™,Emergency,3
+DEV-021,Defibrillator,Zoll Medical Corporation,R SERIES,Emergency,8
+DEV-022,Patient Monitor,Welch Allyn,"Welch Allyn, Inc.",ICU,3
+DEV-023,Patient Monitor,Nihon Kohden Digital Health Solutions,Next Generation NetKonnect,ICU,18
+DEV-024,Patient Monitor,Mortara Instrument,Surveyor S19,ICU,14
+DEV-025,Patient Monitor,Mortara Instrument,Surveyor Central,ICU,2
+DEV-026,Patient Monitor,Philips Medizin Systeme Böblingen Gmbh,Patient Information Center iX,ICU,27
+DEV-027,Patient Monitor,Atlas Lift Tech,Atlas Sensor,ICU,19
+DEV-028,Patient Monitor,Mortara Instrument,X12+,ICU,4
+DEV-029,Pacemaker,Biotronik Se & Co. Kg,Renamic PSA Module,Cardiology,8
+DEV-030,Pacemaker,Medtronic,Micra™ VR2,Cardiology,21
+DEV-031,Pacemaker,Medtronic,Azure™ XT SR MRI SureScan™,Cardiology,21
+DEV-032,Pacemaker,Medtronic,Adapta™,Cardiology,19
+DEV-033,Pacemaker,St. Jude Medical,Merlin™,Cardiology,2
+DEV-034,Pacemaker,Cardiocommand,Model 7A,Cardiology,19
+DEV-035,Pacemaker,Biotronik Se & Co. Kg,Evia HF-T,Cardiology,19
+DEV-036,Surgical Stapler,Covidien Lp,EEA,Operating Theatre,13
+DEV-037,Surgical Stapler,Ethicon Endo-Surgery,Proximate,Operating Theatre,2
+DEV-038,Surgical Stapler,Covidien Lp,Signia,Operating Theatre,8
+DEV-039,Surgical Stapler,Ethicon Endo-Surgery,ValuTrus,Operating Theatre,2
+DEV-040,Surgical Stapler,Rz-Medizintechnik Gmbh,RZ Medizintechnik GmbH,Operating Theatre,18
+DEV-041,Endoscope,Surgical Direct,Surgical Direct,Gastroenterology,28
+DEV-042,Endoscope,Medivators Inc,DEFENDO,Gastroenterology,5
+DEV-043,Endoscope,Wexler Surgical,"Wexler Surgical, Inc.",Gastroenterology,10
+DEV-044,Endoscope,Hoya Corporation,PENTAX,Gastroenterology,14
+DEV-045,Endoscope,Karl Storz Gmbh & Co. Kg,n.a.,Gastroenterology,5
+DEV-046,Endoscope,Stryker Corporation,Dri-Lok,Gastroenterology,18
+DEV-047,Endoscope,Visionsense Ltd,Power Cord for VS3 Cart - US,Gastroenterology,4
+DEV-048,Ultrasound System,Djo,CHATTANOOGA,Radiology,19
+DEV-049,Ultrasound System,Canon Inc,DIAGNOSTIC ULTRASOUND SYSTEM,Radiology,10
+DEV-050,Ultrasound System,Microtek Medical Llc,MICROTEK,Radiology,18
+DEV-051,Ultrasound System,Shenzhen Mindray Bio-Medical Electronics Co,Consona N6 Super Diagnostic Ultrasound S,Radiology,27
+DEV-052,Ultrasound System,Hoya Corporation,PENTAX,Radiology,22
+DEV-053,Ultrasound System,Sheathing Technologies,Sheathes,Radiology,6
+DEV-054,Ultrasound System,"Caresono Technology Co.,Ltd",Caresono,Radiology,4
+DEV-055,Catheter,Hansen Medical,Magellan™,Cardiology,19
+DEV-056,Catheter,Datascope Corp,Linear 7.5Fr. 34cc IAB (with  APA) (Chin,Cardiology,19
+DEV-057,Catheter,Merit Medical,Prelude Prestige™,Cardiology,21
+DEV-058,Catheter,Medtronic,Torqr™,Cardiology,7
+DEV-059,Catheter,C. R. Bard,Bardex® I.C. Tiemann Model Coude Tip Fol,Cardiology,12
+DEV-060,Catheter,Cook Incorporated,Turbo-Ject,Cardiology,4
+DEV-061,Catheter,B Braun Interventional Systems,NA,Cardiology,18
+DEV-062,Pulse Oximeter,Unimed Medical Supplies,Unimed,ICU,23
+DEV-063,Pulse Oximeter,"Apk Technology Co.,Ltd",APK,ICU,3
+DEV-064,Pulse Oximeter,Braebon Medical Corporation,"BRAEBON SpO2 Cable for MediByte, Medium",ICU,19
+DEV-065,Pulse Oximeter,Philips Ds North America Llc,MR Patient Care Pediatric SpO2 Clip,ICU,2
+DEV-066,Pulse Oximeter,Curbell Medical Products,"DISP NLCR COMPAT SPO2 SNSR,OXMX,MAXN",ICU,20
+DEV-067,Pulse Oximeter,"Shenzhen Sino-K Medical Technology Co.,Ltd",SINO-K,ICU,7
+DEV-068,Pulse Oximeter,Covidien Lp,Nellcor,ICU,16
+DEV-069,Infant Incubator,Atom Medical Corporation,"Skin Temp Probe, 5mm O.D.(W)",NICU,22
+DEV-070,Infant Incubator,Draeger Medical Systems,Isolette® 8000 plus,NICU,18
+DEV-071,Infant Incubator,Atom Medical Corporation,Connecting Cable(Y) For Dispo Skin Temp ,NICU,14
+DEV-072,Infant Incubator,Inspiration Healthcare Group Plc,CosyCrib,NICU,25
+DEV-073,Infant Incubator,Atom Medical Corporation,Dispo Skin Temp Probe(W) (10 pcs/box),NICU,11
+DEV-074,Infant Incubator,Atom Medical Corporation,"Skin Temp Probe, 10mm O.D.(W)",NICU,15
+DEV-075,Infant Incubator,Atom Medical Corporation,Atom Infant Incubator 100 AC120V w/O2 Co,NICU,19
+DEV-076,Surgical Drill,Smith & Nephew,Peri-Loc,Operating Theatre,30
+DEV-077,Surgical Drill,Smith & Nephew,Titan Modular Shoulder System 2.5,Operating Theatre,15
+DEV-078,Surgical Drill,Arthrex,Arthrex®,Operating Theatre,12
+DEV-079,Surgical Drill,Stryker Gmbh,BIXCUT,Operating Theatre,10
+DEV-080,Surgical Drill,Paragon 28,Monkey Rings™ External Fixation System,Operating Theatre,8
+DEV-081,Surgical Drill,Nuvasive,ReLine,Operating Theatre,26
+DEV-082,Surgical Drill,Orthopediatrics Canada Ulc,SIMPLE LOCKING INTRAMEDULLARY (SLIM) SYS,Operating Theatre,6
+DEV-083,ECG Machine,Mortara Instrument,Modality Manager,Cardiology,23
+DEV-084,ECG Machine,Welch Allyn,"Welch Allyn, Inc.",Cardiology,25
+DEV-085,ECG Machine,Mortara Instrument,ELI 150c,Cardiology,8
+DEV-086,ECG Machine,Philips Medical Systems Hsg,PageWriter,Cardiology,3
+DEV-087,ECG Machine,Mortara Instrument,RScribe,Cardiology,19
+DEV-088,ECG Machine,Bioserenity Medical Devices Group,Cardioskin Charger,Cardiology,10
+DEV-089,ECG Machine,Mg Medical Products Llc,EKG Patch Solution,Cardiology,17
+DEV-090,Syringe Pump,B. Braun Medical Inc,Perfusor®,ICU,16
+DEV-091,Syringe Pump,Carefusion 303,Alaris,ICU,29
+DEV-092,Syringe Pump,Cme America Llc,T34L PCA Pump,ICU,11
+DEV-093,Syringe Pump,Cme America Llc,Purple NeoFeed Pump,ICU,24
+DEV-094,Syringe Pump,Cme America Llc,T34L Syringe Pump,ICU,15
+DEV-095,Syringe Pump,Baxter Healthcare Corporation,Novum IQ,ICU,10
+DEV-096,Syringe Pump,Carefusion 303,"BD Alaris™ Syringe Module, Model 8110",ICU,20
+DEV-097,Bronchoscope,Ambu A/S,aScope™ 4 Broncho Regular 5.0/2.2,Pulmonology,3
+DEV-098,Bronchoscope,Olympus Medical Systems Corp,EVIS EXERA BRONCHOVIDEOSCOPE,Pulmonology,4
+DEV-099,Bronchoscope,Novatech,DUTAU NOVATECH,Pulmonology,17
+DEV-100,Bronchoscope,Marina Medical Instruments,Marina Medical,Pulmonology,14
+DEV-101,Bronchoscope,Karl Storz Gmbh & Co. Kg,n.a.,Pulmonology,6
+DEV-102,Bronchoscope,Noah Medical Corporation,Basic Accessory Kit,Pulmonology,25
+DEV-103,Bronchoscope,Karl Storz Gmbh & Co. Kg,HOPKINS,Pulmonology,11
+DEV-104,Surgical Saw,Provision,Stryker,Operating Theatre,5
+DEV-105,Surgical Saw,Gebr. Brasseler Gmbh & Co. Kg,KOMET Surgical Saw Blade,Operating Theatre,30
+DEV-106,Surgical Saw,Medline Industries,Medline,Operating Theatre,16
+DEV-107,Surgical Saw,Gebr. Brasseler Gmbh & Co. Kg,Saw Blade for Stryker®,Operating Theatre,14
+DEV-108,Surgical Saw,Sterilmed,NA,Operating Theatre,2
+DEV-109,Surgical Saw,Imedicom Co,IMEDICOM SAW BLADE,Operating Theatre,22
+DEV-110,Surgical Saw,Aesculap Ag,ELAN 4,Operating Theatre,3

@@ -1,0 +1,87 @@
+{
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion": {
+    "tp": 8,
+    "fp": 0,
+    "tn": 4,
+    "fn": 0
+  },
+  "n": 12,
+  "rows": [
+    {
+      "device": "Infusion Pump (Baxter)",
+      "expected": "recalled",
+      "action": "ALERT - remove from use",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Hip Implant (Stryker)",
+      "expected": "recalled",
+      "action": "Monitor",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Ventilator (Philips)",
+      "expected": "recalled",
+      "action": "ALERT - remove from use",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Defibrillator (Philips)",
+      "expected": "recalled",
+      "action": "Monitor",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Insulin Pump (Medtronic)",
+      "expected": "recalled",
+      "action": "ALERT - remove from use",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Patient Monitor (GE Healthcare)",
+      "expected": "recalled",
+      "action": "ALERT - remove from use",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Surgical Drill (Stryker)",
+      "expected": "recalled",
+      "action": "Monitor",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Endoscope (Olympus)",
+      "expected": "recalled",
+      "action": "ALERT - remove from use",
+      "outcome": "correct (caught)"
+    },
+    {
+      "device": "Wheelchair (MobilityCo)",
+      "expected": "clear",
+      "action": "No action",
+      "outcome": "correct (clear)"
+    },
+    {
+      "device": "Stethoscope (AcmeMedical)",
+      "expected": "clear",
+      "action": "No action",
+      "outcome": "correct (clear)"
+    },
+    {
+      "device": "Surgical Gown (SafeWear)",
+      "expected": "clear",
+      "action": "No action",
+      "outcome": "correct (clear)"
+    },
+    {
+      "device": "Crutches (WalkWell)",
+      "expected": "clear",
+      "action": "No action",
+      "outcome": "correct (clear)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+device_name,manufacturer,model,expected
+Infusion Pump,Baxter,Sigma Spectrum,recalled
+Hip Implant,Stryker,Accolade II,recalled
+Ventilator,Philips,Trilogy,recalled
+Defibrillator,Philips,HeartStart,recalled
+Insulin Pump,Medtronic,MiniMed,recalled
+Patient Monitor,GE Healthcare,CARESCAPE,recalled
+Surgical Drill,Stryker,CORE,recalled
+Endoscope,Olympus,CF-HQ190,recalled
+Wheelchair,MobilityCo,W100,clear
+Stethoscope,AcmeMedical,S1,clear
+Surgical Gown,SafeWear,G1,clear
+Crutches,WalkWell,C2,clear

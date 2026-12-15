@@ -1,0 +1,12 @@
+# Keep the backend image lean — the frontend has its own build (frontend/Dockerfile)
+frontend/
+**/__pycache__/
+*.pyc
+.git/
+.venv/
+venv/
+*.log
+api.log
+api.err.log
+reports/*.png
+.env

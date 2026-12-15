@@ -1,0 +1,909 @@
+{
+  "DEV-001": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1682-2017"
+    ]
+  },
+  "DEV-002": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1682-2017"
+    ]
+  },
+  "DEV-003": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1682-2017"
+    ]
+  },
+  "DEV-004": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-2392-2024 (Ongoing) applies to this device: Potential for the backcheck valve to malfunction, resulting in backflow of medication from secondary (piggyback) IV containers into primary IV containers and th",
+    "citations": [
+      "Z-2392-2024",
+      "Z-2390-2024"
+    ]
+  },
+  "DEV-005": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-2392-2024 (Ongoing) applies to this device: Potential for the backcheck valve to malfunction, resulting in backflow of medication from secondary (piggyback) IV containers into primary IV containers and th",
+    "citations": [
+      "Z-2392-2024",
+      "Z-2390-2024"
+    ]
+  },
+  "DEV-006": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-2392-2024 (Ongoing) applies to this device: Potential for the backcheck valve to malfunction, resulting in backflow of medication from secondary (piggyback) IV containers into primary IV containers and th",
+    "citations": [
+      "Z-2392-2024",
+      "Z-2390-2024",
+      "Z-2391-2024"
+    ]
+  },
+  "DEV-007": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1544-2024 (Ongoing) applies to this device: Specific lots of Neria Soft Infusion Sets, which have been shipped into the US Market, have been shipped with the incorrect Instruction for Use (IFU) within the",
+    "citations": [
+      "Z-1544-2024"
+    ]
+  },
+  "DEV-008": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2140-2023 (Ongoing) applies to this device: Due to a software anomaly after approximately 91 days of cumulative use, the ventilator may stop and enter the ambient mode without prior notice.",
+    "citations": [
+      "Z-2140-2023",
+      "Z-2142-2023"
+    ]
+  },
+  "DEV-009": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2140-2023 (Ongoing) applies to this device: Due to a software anomaly after approximately 91 days of cumulative use, the ventilator may stop and enter the ambient mode without prior notice.",
+    "citations": [
+      "Z-2140-2023",
+      "Z-2130-2024",
+      "Z-2142-2023"
+    ]
+  },
+  "DEV-010": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1568-2022"
+    ]
+  },
+  "DEV-011": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2140-2023 (Ongoing) applies to this device: Due to a software anomaly after approximately 91 days of cumulative use, the ventilator may stop and enter the ambient mode without prior notice.",
+    "citations": [
+      "Z-2140-2023",
+      "Z-2142-2023"
+    ]
+  },
+  "DEV-012": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1568-2022"
+    ]
+  },
+  "DEV-013": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2014-2025 (Ongoing) applies to this device: Potential for inaccurate measurement of the patient circuit compliance during the patient circuit test due to combination of incorrect pre-use leakage test and ",
+    "citations": [
+      "Z-2014-2025",
+      "Z-2013-2025",
+      "Z-2015-2025"
+    ]
+  },
+  "DEV-014": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2074-2021 (Ongoing) applies to this device: It has been identified that ventilators equipped with High Flow Therapy (Software Versions 3.00 and 3.10), that includes a designed safety mechanism that limits",
+    "citations": [
+      "Z-2074-2021",
+      "Z-0908-2022",
+      "Z-0909-2022"
+    ]
+  },
+  "DEV-015": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1321-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1321-2025",
+      "Z-1323-2025",
+      "Z-1320-2025"
+    ]
+  },
+  "DEV-016": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1321-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1321-2025",
+      "Z-1323-2025",
+      "Z-1320-2025"
+    ]
+  },
+  "DEV-017": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1321-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1321-2025",
+      "Z-1323-2025",
+      "Z-1320-2025"
+    ]
+  },
+  "DEV-018": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1323-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1323-2025",
+      "Z-1321-2025"
+    ]
+  },
+  "DEV-019": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1321-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1321-2025",
+      "Z-1323-2025",
+      "Z-1320-2025"
+    ]
+  },
+  "DEV-020": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1323-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1323-2025",
+      "Z-1321-2025",
+      "Z-0988-2022"
+    ]
+  },
+  "DEV-021": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1321-2025 (Ongoing) applies to this device: The potential for devices to fail their self-test as a result of prolonged exposure to extreme environments (temperature and/or humidity).",
+    "citations": [
+      "Z-1321-2025",
+      "Z-1323-2025",
+      "Z-1320-2025"
+    ]
+  },
+  "DEV-022": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1484-2021 (Terminated) applies to this device: Devices do not meet IEC 60601-2-27 requirements as labeled. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1484-2021"
+    ]
+  },
+  "DEV-023": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0585-2019 (Ongoing) applies to this device: Patient monitors may restart due to network overload caused by network configuration.",
+    "citations": [
+      "Z-0585-2019",
+      "Z-0586-2019",
+      "Z-0455-2026"
+    ]
+  },
+  "DEV-024": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0110-2015 (Terminated) applies to this device: Martara Instrument, Inc. has recently became aware of a potential safety hazard involving our Surveyor rand S12 S19 Patient Monitors. A hazardous situation may  \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0110-2015"
+    ]
+  },
+  "DEV-025": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0110-2015 (Terminated) applies to this device: Martara Instrument, Inc. has recently became aware of a potential safety hazard involving our Surveyor rand S12 S19 Patient Monitors. A hazardous situation may  \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0110-2015"
+    ]
+  },
+  "DEV-026": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0858-2016 (Terminated) applies to this device: Reconstructed ECG leads viewed or printed at the Information Center iX may misrepresent the ECG waveform in specific leads. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0858-2016"
+    ]
+  },
+  "DEV-027": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0585-2019"
+    ]
+  },
+  "DEV-028": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0110-2015 (Terminated) applies to this device: Martara Instrument, Inc. has recently became aware of a potential safety hazard involving our Surveyor rand S12 S19 Patient Monitors. A hazardous situation may  \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0110-2015"
+    ]
+  },
+  "DEV-029": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0373-2018"
+    ]
+  },
+  "DEV-030": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-0808-2019 (Ongoing) applies to this device: A  subset of Medtronic dual chamber pacemakers distributed worldwide between 10 March 2017 and 7 January 2019 under the brand names Adapta, Versa, and Sensia wh",
+    "citations": [
+      "Z-0808-2019"
+    ]
+  },
+  "DEV-031": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-0808-2019 (Ongoing) applies to this device: A  subset of Medtronic dual chamber pacemakers distributed worldwide between 10 March 2017 and 7 January 2019 under the brand names Adapta, Versa, and Sensia wh",
+    "citations": [
+      "Z-0808-2019"
+    ]
+  },
+  "DEV-032": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-0808-2019 (Ongoing) applies to this device: A  subset of Medtronic dual chamber pacemakers distributed worldwide between 10 March 2017 and 7 January 2019 under the brand names Adapta, Versa, and Sensia wh",
+    "citations": [
+      "Z-0808-2019"
+    ]
+  },
+  "DEV-033": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-1531-2021 (Ongoing) applies to this device: Due to a manufacturing issue associated with the mixing process of the epoxy used in the manufacture of pacemaker from years 2015 through 2018, the affected dev",
+    "citations": [
+      "Z-1531-2021"
+    ]
+  },
+  "DEV-034": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1356-2015"
+    ]
+  },
+  "DEV-035": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0373-2018"
+    ]
+  },
+  "DEV-036": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0009-2021 (Ongoing) applies to this device: The device staples may not properly form upon application preventing adequate hemostasis.  Use of a product with this assembly error may result in incomplete st",
+    "citations": [
+      "Z-0009-2021",
+      "Z-0003-2021"
+    ]
+  },
+  "DEV-037": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class I Z-1276-2019 (Completed) applies to this device: The staplers may have an insufficient firing stroke to break the washer and completely form staples. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1276-2019"
+    ]
+  },
+  "DEV-038": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0009-2021 (Ongoing) applies to this device: The device staples may not properly form upon application preventing adequate hemostasis.  Use of a product with this assembly error may result in incomplete st",
+    "citations": [
+      "Z-0009-2021",
+      "Z-0003-2021"
+    ]
+  },
+  "DEV-039": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class I Z-1276-2019 (Completed) applies to this device: The staplers may have an insufficient firing stroke to break the washer and completely form staples. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1276-2019"
+    ]
+  },
+  "DEV-040": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1276-2019"
+    ]
+  },
+  "DEV-041": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0653-2016 (Terminated) applies to this device: This correction to the da Vinci Xi I&A User Manual communicates proper use of the da Vinci Xi 8 mm Endoscopes in combination with the da Vinci 8 mm and 12 mm ca \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0653-2016"
+    ]
+  },
+  "DEV-042": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1777-2020 (Terminated) applies to this device: Medivators is recalling Endo SmartCap Tubing due to a manufacturing anomaly that may present during procedures as inadequate insufflation, presence of air bubbl \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1777-2020"
+    ]
+  },
+  "DEV-043": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-2328-2020 (Terminated) applies to this device: Small but detectable holes in the sterilization wrap used with the firm's 8 mm endoscope sterilization trays and handheld camera sterilization trays could lead  \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-2328-2020"
+    ]
+  },
+  "DEV-044": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1276-2014"
+    ]
+  },
+  "DEV-045": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1276-2014"
+    ]
+  },
+  "DEV-046": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0569-2015 (Terminated) applies to this device: In certain operating room environments, a colored screen image occurs with the 1488 Cameras that were manufactured during a specific time period \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0569-2015"
+    ]
+  },
+  "DEV-047": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1276-2014"
+    ]
+  },
+  "DEV-048": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1104-2013"
+    ]
+  },
+  "DEV-049": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1104-2013"
+    ]
+  },
+  "DEV-050": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-2351-2019 (Ongoing) applies to this device: The action is being initiated due to internal testing which identified a possibility for transducers to exceed the acoustic output power (AOP) values defined . ",
+    "citations": [
+      "Z-2351-2019",
+      "Z-3217-2024"
+    ]
+  },
+  "DEV-051": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1104-2013"
+    ]
+  },
+  "DEV-052": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1104-2013"
+    ]
+  },
+  "DEV-053": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1006-2026 (Ongoing) applies to this device: Vaginal/rectal ultrasound probe covers with a viral barrier may have product defects, which may result in contamination during use, posing an infection risk.",
+    "citations": [
+      "Z-1006-2026"
+    ]
+  },
+  "DEV-054": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0816-2018"
+    ]
+  },
+  "DEV-055": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1449-2015 (Terminated) applies to this device: Based on investigation of two complaint incidents, all Hansen Medical Magellan Robotic System (Model No. 11132 and 11139) may experience an unexpected event dur \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1449-2015"
+    ]
+  },
+  "DEV-056": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-2223-2023 (Ongoing) applies to this device: During IAB catheter insertion, the introducer dilator may fracture at the hub, leaving the body of the introducer dilator housed within the sheath.  Risks to he",
+    "citations": [
+      "Z-2223-2023",
+      "Z-3151-2024",
+      "Z-2217-2023"
+    ]
+  },
+  "DEV-057": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0627-2024 (Ongoing) applies to this device: The sterility of microcatheter and infusion system devices cannot be guaranteed.",
+    "citations": [
+      "Z-0627-2024"
+    ]
+  },
+  "DEV-058": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class I Z-2611-2019 (Terminated) applies to this device: There is a potential for extensive loss of primary segment material exposing underlying stainless-steel braid wires on a subset of 6F Sherpa catheters. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-2611-2019"
+    ]
+  },
+  "DEV-059": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1164-2014"
+    ]
+  },
+  "DEV-060": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1527-2024 (Ongoing) applies to this device: Packaging may have low seal strength and not meet peel strength specifications, compromising device sterility",
+    "citations": [
+      "Z-1527-2024",
+      "Z-1788-2026"
+    ]
+  },
+  "DEV-061": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-2382-2015 (Terminated) applies to this device: The manufacturer, B. Braun medical France, received endotoxin test results that are out of specification for the peelable sheath (A1537). \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-2382-2015"
+    ]
+  },
+  "DEV-062": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1690-2017 (Terminated) applies to this device: Nonin manufactures and sells two 8500 handheld pulse oximeters (Model 8500 with no memory feature and the 8500M which has a memory feature). Some of the devices \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1690-2017"
+    ]
+  },
+  "DEV-063": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1690-2017"
+    ]
+  },
+  "DEV-064": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1539-2024 (Ongoing) applies to this device: Their is a potential that Oximeter may automatically power off and on  resulting in loss of monitoring.",
+    "citations": [
+      "Z-1539-2024",
+      "Z-1538-2024",
+      "Z-1537-2024"
+    ]
+  },
+  "DEV-065": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1690-2017"
+    ]
+  },
+  "DEV-066": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1690-2017 (Terminated) applies to this device: Nonin manufactures and sells two 8500 handheld pulse oximeters (Model 8500 with no memory feature and the 8500M which has a memory feature). Some of the devices \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1690-2017"
+    ]
+  },
+  "DEV-067": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1690-2017 (Terminated) applies to this device: Nonin manufactures and sells two 8500 handheld pulse oximeters (Model 8500 with no memory feature and the 8500M which has a memory feature). Some of the devices \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1690-2017"
+    ]
+  },
+  "DEV-068": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-2268-2015 (Terminated) applies to this device: Potential missing segments on the display that can result in misinterpretation of data. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-2268-2015"
+    ]
+  },
+  "DEV-069": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1945-2012 (Terminated) applies to this device: There is a potential for the device's canopy to move unintentionally when using the incubator mode or radiant warmer mode. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-070": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1945-2012 (Terminated) applies to this device: There is a potential for the device's canopy to move unintentionally when using the incubator mode or radiant warmer mode. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-071": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1945-2012 (Terminated) applies to this device: There is a potential for the device's canopy to move unintentionally when using the incubator mode or radiant warmer mode. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-072": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-073": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1945-2012 (Terminated) applies to this device: There is a potential for the device's canopy to move unintentionally when using the incubator mode or radiant warmer mode. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-074": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1945-2012 (Terminated) applies to this device: There is a potential for the device's canopy to move unintentionally when using the incubator mode or radiant warmer mode. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-075": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1945-2012 (Terminated) applies to this device: There is a potential for the device's canopy to move unintentionally when using the incubator mode or radiant warmer mode. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1945-2012"
+    ]
+  },
+  "DEV-076": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0235-2016"
+    ]
+  },
+  "DEV-077": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0235-2016"
+    ]
+  },
+  "DEV-078": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-1310-2021 (Terminated) applies to this device: The color indicator on the proximal end of the shaft of the AR-8770-02 is the incorrect color. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-1310-2021"
+    ]
+  },
+  "DEV-079": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0235-2016 (Terminated) applies to this device: It was reported that packaging was not properly sealed. \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0235-2016"
+    ]
+  },
+  "DEV-080": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1458-2022 (Ongoing) applies to this device: Incorrect labeling; There is  potential that the drill packaging contains the incorrect part number.",
+    "citations": [
+      "Z-1458-2022"
+    ]
+  },
+  "DEV-081": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0235-2016"
+    ]
+  },
+  "DEV-082": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0235-2016"
+    ]
+  },
+  "DEV-083": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-084": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-085": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-086": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-087": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-088": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-089": {
+    "action": "No action",
+    "alert": false,
+    "justification": "No FDA recalls were found that match this device.",
+    "citations": []
+  },
+  "DEV-090": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-2434-2024 (Ongoing) applies to this device: Perfusor Space Syringe Pump's instructions for use previously identified Monoject syringes as an option for use. However, changes to manufacturing to Cardinal H",
+    "citations": [
+      "Z-2434-2024",
+      "Z-2437-2024"
+    ]
+  },
+  "DEV-091": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class I Z-2362-2015 (Terminated) applies to this device: Channel  Error code is displayed on the PC unit with an audio and visual alarm, and on the syringe module.  After the error is cleared on the PCU, the syringe p \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-2362-2015"
+    ]
+  },
+  "DEV-092": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0527-2021 (Terminated) applies to this device: Multiple reasons:  1) Due to wear and tear of pump motor block mechanism - may cause under infusion situations without the pump alarm being generated.  2) Due t \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0527-2021"
+    ]
+  },
+  "DEV-093": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0527-2021 (Terminated) applies to this device: Multiple reasons:  1) Due to wear and tear of pump motor block mechanism - may cause under infusion situations without the pump alarm being generated.  2) Due t \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0527-2021"
+    ]
+  },
+  "DEV-094": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Class II Z-0527-2021 (Terminated) applies to this device: Multiple reasons:  1) Due to wear and tear of pump motor block mechanism - may cause under infusion situations without the pump alarm being generated.  2) Due t \u2014 recall is historical; verify current stock.",
+    "citations": [
+      "Z-0527-2021"
+    ]
+  },
+  "DEV-095": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2334-2025 (Ongoing) applies to this device: Baxter Healthcare Corporation is issuing an Urgent Medical Device Correction for the Novum IQ Large Volume Pump (LVP) and Novum IQ Syringe Pump (SP) due to soft",
+    "citations": [
+      "Z-2334-2025",
+      "Z-2333-2025",
+      "Z-3065-2026"
+    ]
+  },
+  "DEV-096": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class I Z-2882-2020 (Ongoing) applies to this device: The Alaris PC unit can display incorrect syringe type and/or syringe sizes.  This could result in delays in infusion, under-infusion, or over-infusion.",
+    "citations": [
+      "Z-2882-2020",
+      "Z-0185-2024",
+      "Z-2823-2020"
+    ]
+  },
+  "DEV-097": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0327-2024"
+    ]
+  },
+  "DEV-098": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0327-2024 (Ongoing) applies to this device: Channel air drying process was not validated, and that a small percentage of scopes returned to customers after repair had a wet channel. Water remaining in the",
+    "citations": [
+      "Z-0327-2024",
+      "Z-0328-2024"
+    ]
+  },
+  "DEV-099": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-0327-2024"
+    ]
+  },
+  "DEV-100": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0679-2025 (Ongoing) applies to this device: Not all biopsy tools meant to fit bronchoscope channel (2.1mm inner diameter/length greater or equal to 1100mm) will pass through if scope channel positioned in",
+    "citations": [
+      "Z-0679-2025"
+    ]
+  },
+  "DEV-101": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1055-2022 (Ongoing) applies to this device: Failure to achieve the expected six-log reduction in microorganisms following the disinfection process.",
+    "citations": [
+      "Z-1055-2022"
+    ]
+  },
+  "DEV-102": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-0679-2025 (Ongoing) applies to this device: Not all biopsy tools meant to fit bronchoscope channel (2.1mm inner diameter/length greater or equal to 1100mm) will pass through if scope channel positioned in",
+    "citations": [
+      "Z-0679-2025"
+    ]
+  },
+  "DEV-103": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1055-2022 (Ongoing) applies to this device: Failure to achieve the expected six-log reduction in microorganisms following the disinfection process.",
+    "citations": [
+      "Z-1055-2022"
+    ]
+  },
+  "DEV-104": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1127-2013"
+    ]
+  },
+  "DEV-105": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1127-2013"
+    ]
+  },
+  "DEV-106": {
+    "action": "ALERT - remove from use",
+    "alert": true,
+    "justification": "Class II Z-1125-2023 (Ongoing) applies to this device: The recall is due to the perforated bag not allowing for outside of the kit wrapping to be sterile, therefore, only the contents inside the kits wrapping are st",
+    "citations": [
+      "Z-1125-2023"
+    ]
+  },
+  "DEV-107": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1127-2013"
+    ]
+  },
+  "DEV-108": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1127-2013"
+    ]
+  },
+  "DEV-109": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1127-2013"
+    ]
+  },
+  "DEV-110": {
+    "action": "Monitor",
+    "alert": false,
+    "justification": "Lower-severity or partial match found. Monitor and verify model/lot numbers.",
+    "citations": [
+      "Z-1127-2013"
+    ]
+  }
+}

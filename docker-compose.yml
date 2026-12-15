@@ -1,0 +1,34 @@
+# One-command deployment: FastAPI backend + nginx-served React frontend.
+#
+#   1. put your LLM key in .env     (e.g. LLM_PROVIDER=groq, LLM_API_KEY=gsk_...)
+#   2. docker compose up --build
+#   3. open http://localhost:8080   (login: admin@hospital.org / admin123)
+#
+# The ./data folder is mounted so the prebuilt recall index, inventory, and
+# database are used — no rebuild needed. Only the backend talks to the LLM.
+
+services:
+  backend:
+    build: .
+    environment:
+      - LLM_PROVIDER=${LLM_PROVIDER:-groq}
+      - LLM_API_KEY=${LLM_API_KEY:-}
+      - LLM_MODEL=${LLM_MODEL:-}
+      - JWT_SECRET=${JWT_SECRET:-change-me-in-production}
+      # Optional real email sending; if unset, alerts are safely saved to
+      # data/sent_alerts/ instead of being sent.
+      - SMTP_HOST=${SMTP_HOST:-}
+      - SMTP_USER=${SMTP_USER:-}
+      - SMTP_PASSWORD=${SMTP_PASSWORD:-}
+      - ALERT_EMAIL_TO=${ALERT_EMAIL_TO:-biomed@hospital.org}
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    depends_on:
+      - backend
+    ports:
+      - "8080:80"
+    restart: unless-stopped

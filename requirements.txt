@@ -1,0 +1,31 @@
+# ---- Core / data ----
+requests==2.32.3
+python-dotenv==1.0.1
+pydantic==2.9.2
+
+# ---- RAG / vector database (compiler-free, local) ----
+qdrant-client==1.20.0
+fastembed==0.9.1
+
+# ---- Agents (LangGraph) + LLM client ----
+langgraph==0.2.45
+langchain-core==0.3.15
+openai==1.54.3          # OpenAI-compatible client (works with Ollama/Groq/OpenAI/Gemini)
+httpx==0.27.2           # pinned for openai compatibility
+
+# ---- Machine learning (early-warning) ----
+pandas==2.2.3
+scikit-learn==1.5.2
+
+# ---- Reports (PDF) ----
+reportlab==4.2.5
+
+# ---- REST API + auth ----
+fastapi==0.115.4
+uvicorn[standard]==0.32.0
+PyJWT==2.9.0            # JWT login tokens
+bcrypt==4.2.0           # password hashing
+cryptography==43.0.3    # self-signed cert generation (scripts/make_cert.py)
+
+# ---- MCP server ----
+mcp==1.30.0
